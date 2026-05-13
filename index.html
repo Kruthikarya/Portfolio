@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <div class="home-content">
+            <div class="text-content" data-aos="fade-right">
+                <h1>Hello, I'm <span class="highlight">Kruthik Arya B M</span></h1>
+                <h2>Student at SJC Institute of Technology</h2>
+                <p>Passionate about creating innovative solutions through technology</p>
+                <a href="#contact" class="cta-button">Get In Touch</a>
+            </div>
+            <div class="image-content" data-aos="fade-left">
+                <div class="profile-image">
+                    <img src="profile.jpg" alt="Profile Picture">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2 class="section-title" data-aos="fade-up">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card" data-aos="flip-left">
+                <i class="fas fa-code"></i>
+                <h3>Frontend Development</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 85%;"></div>
+                </div>
+            </div>
+            <div class="skill-card" data-aos="flip-left">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Operating Systems</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 80%;"></div>
+                </div>
+            </div>
+            <div class="skill-card" data-aos="flip-left">
+                <i class="fab fa-java"></i>
+                <h3>Java</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 75%;"></div>
+                </div>
+            </div>
+            <div class="skill-card" data-aos="flip-left">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+                <div class="skill-bar">
+                    <div class="skill-progress" style="width: 80%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title" data-aos="fade-up">My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card" data-aos="zoom-in">
+                <i class="fas fa-robot"></i>
+                <h3>AI Career Guidance Application</h3>
+                <p>Developed an AI-powered application to help students make informed career decisions based on their skills and interests.</p>
+            </div>
+            <div class="project-card" data-aos="zoom-in">
+                <i class="fas fa-code"></i>
+                <h3>Personal Portfolio</h3>
+                <p>Created a responsive portfolio website showcasing my skills and projects using modern web technologies.</p>
+            </div>
+            <div class="project-card" data-aos="zoom-in">
+                <i class="fas fa-clone"></i>
+                <h3>Clone Applications</h3>
+                <p>Successfully recreated popular applications to enhance my development skills and understanding of modern UI/UX.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info" data-aos="fade-right">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>email@example.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+1234567890</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>SJC Institute of Technology</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Personal Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
